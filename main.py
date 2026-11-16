@@ -37,7 +37,7 @@ class InventoryManager:
         with open(self.data_file, "w", encoding="utf-8") as file:
             json.dump(data_to_save, file, indent=4)
 
-    def add_game(self, title, console, price, stock, condition)
+    def add_game(self, title, console, price, stock, condition):
         if not title.strip() or not console.strip():
             return False, "Title and console cannot be empty."
         if price =< 0:
