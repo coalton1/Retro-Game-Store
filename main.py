@@ -1,7 +1,7 @@
 import json
 import os
 from retrogameclass import RetroGame
-
+import tkinter as tk
 
 class InventoryManager:
     def __init__(self, data_file="inventory.json"):
