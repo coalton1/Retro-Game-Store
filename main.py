@@ -46,10 +46,10 @@ class InventoryManager:
             return False, "Stock cannot be negative."
         new_game = RetroGame(
         title.strip(), console.strip(), price, stock, condition.strip()
-    )
-    self.inventory.append(new_game)
-    self.save(inventory)
-    Return True, f"'{new_game.title}' added for {new_game.console} at {new_game.price} with {new_game.stock} copy."
+        )
+        self.inventory.append(new_game)
+        self.save(inventory)
+        Return True, f"'{new_game.title}' added for {new_game.console} at {new_game.price} with {new_game.stock} copy."
 
     def sell_game(self, index, quantity=1):
         if not (0 <= index < len(self.inventory)):
