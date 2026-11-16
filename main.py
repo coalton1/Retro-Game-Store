@@ -37,6 +37,21 @@ class InventoryManager:
         with open(self.data_file, "w", encoding="utf-8") as file:
             json.dump(data_to_save, file, indent=4)
 
+    def add_game(self, title, console, price, stock, condition)
+        if not title.strip() or not console.strip():
+            return False, "Title and console cannot be empty."
+        if price =< 0:
+            return False, "Price must be above zero."
+        if stock < 0:
+            return False, "Stock cannot be negative."
+
+    new_game = RetroGame(
+        title.strip(), console.strip(), price, stock, condition.strip()
+    )
+    self.inventory.append(new_game)
+    self.save(inventory)
+    Return True, f"'{new_game.title}' added for {new_game.console} at {new_game.price} with {new_game.stock} copy."
+
     def sell_game(self, index, quantity=1):
         if not (0 <= index < len(self.inventory)):
             return False, "Invalid game selection."
