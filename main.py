@@ -44,8 +44,7 @@ class InventoryManager:
             return False, "Price must be above zero."
         if stock < 0:
             return False, "Stock cannot be negative."
-
-    new_game = RetroGame(
+        new_game = RetroGame(
         title.strip(), console.strip(), price, stock, condition.strip()
     )
     self.inventory.append(new_game)
