@@ -49,8 +49,9 @@ class InventoryManager:
         title.strip(), console.strip(), price, stock, condition.strip()
         )
         self.inventory.append(new_game)
-        self.save(self.inventory)
-        return True, f"'{new_game.title}' added for {new_game.console} at {new_game.price} with {new_game.stock} copy."
+        self.save_inventory()
+        copies = "copy" if new_game.stock == 1 else "copies"
+        return True, f"'{new_game.title}' added for {new_game.console} at {new_game.price} with {new_game.stock} {copies}."
 
     def sell_game(self, index, quantity=1):
         if not (0 <= index < len(self.inventory)):
@@ -59,7 +60,7 @@ class InventoryManager:
         game = self.inventory[index]
         if game.sell_copy(quantity):
             self.save_inventory()
-            return True, f"Sold {quantity} copy of {game.title}. Remaining stock: {game.stock}"
+            return True, f"Sold {quantity} { 'copy' if quantity == 1 else 'copies' } of {game.title}. Remaining stock: {game.stock}"
         return False, "Out of stock! Cannot complete sale."
 
     def restock_game(self, index, quantity):
