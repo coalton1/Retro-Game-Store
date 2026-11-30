@@ -1,0 +1,23 @@
+[
+    {
+        "title": "Super Mario 64",
+        "console": "N64",
+        "price": 54.99,
+        "stock": 4,
+        "condition": "Good"
+    },
+    {
+        "title": "Kingdom Hearts",
+        "console": "PS2",
+        "price": 14.99,
+        "stock": 2,
+        "condition": "Great"
+    },
+    {
+        "title": "The Legend of Zelda: Ocarina of Time",
+        "console": "N64",
+        "price": 89.99,
+        "stock": 1,
+        "condition": "Okay"
+    }
+]
